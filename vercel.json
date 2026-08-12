@@ -1,0 +1,15 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Vercel-Id", "value": "" },
+        { "key": "X-Vercel-Cache", "value": "" },
+        { "key": "Server", "value": "nginx/1.18.0 (Ubuntu)" },
+        { "key": "X-Powered-By", "value": "" }
+      ]
+    }
+  ]
+}
